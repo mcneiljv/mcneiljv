@@ -37,7 +37,7 @@ const jamie = {
     tools: [
       'ReactJS',
       'Node',
-      'Godot',
+      'Godot Engine',
       'Storybook',
       'Styled-Components',
       'React Native',
