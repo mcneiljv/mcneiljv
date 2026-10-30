@@ -25,11 +25,11 @@ Pick a slot if you'd like to meet me and chat about anything tech-related, team 
 ```javascript
 const jamie = {
   pronouns: 'They' | 'Them',
-  code: ['TypeScript', 'Javascript', 'HTML', 'CSS', 'PHP', 'Python', 'Kotlin'],
+  code: ['TypeScript', 'Javascript', 'GDScript', 'Python', 'Kotlin', 'HTML', 'CSS', 'PHP'],
   askMeAbout: [
-    'web dev',
-    'app dev',
-    'mobile-first dev',
+    'software dev',
+    'game dev',
+    'mobile-first',
     'UI/UX',
     'tech trends'
   ],
@@ -37,6 +37,7 @@ const jamie = {
     tools: [
       'ReactJS',
       'Node',
+      'Godot',
       'Storybook',
       'Styled-Components',
       'React Native',
