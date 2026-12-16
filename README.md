@@ -1,5 +1,6 @@
 <h2>Hello 👋, I'm Jamie! <img src="https://64.media.tumblr.com/d8c347cf3e03580d0cf07b9f87cc0147/tumblr_mirqjfhcBM1rfjowdo1_640.gif" width="40"></h2>
-<img align='right' width="320" alt="jamie" src="https://github.com/user-attachments/assets/b60ba058-db9e-4c9b-abd4-54d9eca5502c" />
+<img align='right' height="320" alt="radical-jamie" src="https://github.com/user-attachments/assets/5695bc7b-2ba2-4f7d-90d7-8ddb7be37256" />
+
 
 <p><em>Software Engineer and Aspiring Game Developer
 </em></p>
